@@ -1,0 +1,4 @@
+selenium==4.11.2
+pytest==7.4.0
+# Optional: Automatically manage browser drivers
+# webdriver-manager==3.8.5
